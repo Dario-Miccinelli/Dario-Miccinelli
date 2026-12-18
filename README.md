@@ -2,7 +2,7 @@
 
 # Hi, I'm Dario Miccinelli
 
-I'm a **full-stack developer** from Italy, based in **Aarhus, Denmark**. I work with **C# and .NET** every day and currently working at **Relewise**.
+I am a full-stack developer based in Aarhus, Denmark, originally from Italy. I work with **C#** and **.NET** every day, and I am currently employed at Relewise.
 
 I love turning a rough idea into a working app and watching someone use it for the first time.
 
