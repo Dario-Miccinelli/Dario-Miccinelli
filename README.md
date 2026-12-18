@@ -1,26 +1,21 @@
+<img src="./assets/aarhus.gif" width="100%" alt="Animated terminal over a neon waterfront in Aarhus">
 
+# Hi, I'm Dario Miccinelli
 
+I'm a **full-stack developer** from Italy, based in **Aarhus, Denmark**. I work with **C# and .NET** every day and have experience at **Relewise**.
 
+I care about how backend decisions shape the experience on screen. When a request fails, for example, I want the API to give the interface enough information to help someone recover.
 
-<h1 align="center">Hi 👋, I'm Dario Miccinelli</h1>
-<h3 align="center">A passionate Full Stack Developer from Italy (Based in Aarhus, Denmark) </h3
+[Connect on LinkedIn](https://www.linkedin.com/in/dariomiccinelli/) · [Email me](mailto:dariomiccinelliDK@outlook.com)
 
+## Tech stack
 
-<img align="right" alt="Coding" width="350" height="340"  src="https://s3.gifyu.com/images/Hi-Im-Dario-3.gif">
+<img src="./assets/stack.png" width="100%" alt="Daily stack: C# and .NET. Web development: JavaScript, React, Vue.js, HTML, CSS, PHP, Laravel and MySQL.">
 
+## AI & developer experience
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dario-miccinelli&label=Profile%20views&color=0e75b6&style=flat" alt="dario-miccinelli" /> </p>
+I'm interested in how AI can help developers find their way around unfamiliar code. I'd like to see tools that explain a suggestion and point to the code behind it so I can check the reasoning myself.
 
+## Away from the keyboard
 
-- 📫 How to reach me: **dariomiccinelliDK@outlook.com**
-
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/dariomiccinelli" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dariomiccinelli" height="30" width="40" /></a>
-</p>
-
-
-
-
+Astronomy gets me looking at the whole sky. Photography makes me choose what to leave out of the frame.
