@@ -25,3 +25,7 @@ I'm especially interested in how far I can push autonomous agents and how they'l
 I'm really into **astronomy**. One thing I love about looking at the night sky is thinking about how long the light from a star has been traveling before it reaches us. I still find that hard to wrap my head around.
 
 I also love **photography**, especially the way it makes me pay attention to places I already know. Sometimes all it takes is a change in the light for me to notice something I've walked past a hundred times.
+
+---
+
+Want a README like mine? I built [GitHub README Optimizer](https://github.com/Dario-Miccinelli/github-readme-optimizer) so you can create your own.
