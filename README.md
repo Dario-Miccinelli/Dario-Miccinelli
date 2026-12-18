@@ -4,7 +4,7 @@
 
 I'm a **full-stack developer** from Italy, based in **Aarhus, Denmark**. I work with **C# and .NET** every day and have experience at **Relewise**.
 
-I care about how backend decisions shape the experience on screen. When a request fails, for example, I want the API to give the interface enough information to help someone recover.
+I love turning a rough idea into a working app and watching someone use it for the first time.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/dariomiccinelli/) · [Email me](mailto:dariomiccinelliDK@outlook.com)
 
@@ -12,9 +12,9 @@ I care about how backend decisions shape the experience on screen. When a reques
 
 <img src="./assets/stack.png" width="100%" alt="Daily stack: C# and .NET. Web development: JavaScript, React, Vue.js, HTML, CSS, PHP, Laravel and MySQL.">
 
-## AI & developer experience
+## What I'm exploring
 
-I'm interested in how AI can help developers find their way around unfamiliar code. I'd like to see tools that explain a suggestion and point to the code behind it so I can check the reasoning myself.
+**AI is my main focus right now.** I'm exploring how it can help me write software and where it can save people time in the apps they already use.
 
 ## Away from the keyboard
 
