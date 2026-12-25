@@ -43,3 +43,4 @@ I love to **travel**. The Nordic countries are my favorite, mostly because so mu
 
 Want a README like mine? I built [GitHub README Optimizer](https://github.com/Dario-Miccinelli/github-readme-optimizer) so you can create your own.
 
+[Try Profile Studio ↗](https://dario-miccinelli.github.io/github-readme-optimizer/)
