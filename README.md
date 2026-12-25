@@ -1,31 +1,30 @@
-<img src="./assets/aarhus.gif" width="100%" alt="Animated terminal over a neon waterfront in Aarhus">
+![Profile banner](./assets/aarhus.gif)
 
 # Hi, I'm Dario Miccinelli
 
-I am a full-stack developer based in Aarhus, Denmark, originally from Italy. I work with **C#** and **.NET** every day, and I am currently employed at Relewise.
+I'm a full-stack developer at **Relewise** in Aarhus, Denmark. Originally from Italy, I now spend my working days building software with **C#** and **.NET**.
 
-I love turning a rough idea into a working app and watching someone use it for the first time.
+My favorite part of building an app is watching someone use it for the first time.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/dariomiccinelli/) · [Email me](mailto:dariomiccinelliDK@outlook.com)
 
-## My current focus: AI & Automation
+## Where AI agents fit into my work
 
-AI is easily what I'm most excited about these days. I'm spending a lot of my time exploring **AI agents**, experimenting with new tools and figuring out how to integrate them into my daily workflow.
-
-My goal is to automate as much of the repetitive work as possible, giving myself more time to build new features, experiment with ideas and solve the problems I actually enjoy working on.
-
-I'm especially interested in how far I can push autonomous agents and how they'll change the way we build software.
+I'm experimenting with **AI agents** to see which repetitive tasks I can hand off. One example is [GitHub README Optimizer](https://github.com/Dario-Miccinelli/github-readme-optimizer), a skill I built to turn a CV or a few notes into a profile like this one.
 
 ## Tech stack
 
-<img src="./assets/stack.png" width="100%" alt="Daily stack: C# and .NET. Web development: JavaScript, React, Vue.js, HTML, CSS, PHP, Laravel and MySQL.">
+![Daily stack — C#, .NET. Web development — JavaScript, React, Vue.js, HTML, CSS, PHP, Laravel, MySQL](./assets/stack-circuit.svg)
 
-## Away from the keyboard
+<details>
+<summary>After hours · Astronomy &amp; photography</summary>
 
-I'm really into **astronomy**. One thing I love about looking at the night sky is thinking about how long the light from a star has been traveling before it reaches us. I still find that hard to wrap my head around.
+**Astronomy** makes me think about time. When I look at a star, I try to imagine how long its light was traveling before it reached me.
 
-I also love **photography**, especially the way it makes me pay attention to places I already know. Sometimes all it takes is a change in the light for me to notice something I've walked past a hundred times.
+**Photography** makes me slow down closer to home. A change in the light can make me stop on a street I’ve walked down a hundred times.
+
+</details>
 
 ---
 
-Want a README like mine? I built [GitHub README Optimizer](https://github.com/Dario-Miccinelli/github-readme-optimizer) so you can create your own.
+[Explore the skill](https://github.com/Dario-Miccinelli/github-readme-optimizer) · [See the banner gallery](https://github.com/Dario-Miccinelli/github-readme-optimizer#choose-a-banner)
